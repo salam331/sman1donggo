@@ -1,0 +1,6 @@
+{
+  "command": "flutter run",
+  "serverUrl": "http://localhost:1462/#/home",
+  "authenticateProxy": false,
+  "commitMode": "commits"
+}

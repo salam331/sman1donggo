@@ -1,0 +1,36 @@
+// File: android/build.gradle
+
+plugins {
+    // ✅ Tambahkan plugin Google Services (Firebase)
+    id 'com.google.gms.google-services' version '4.4.2' apply false
+    // ✅ Tambahkan plugin Android Gradle
+    id 'com.android.application' version '8.6.1' apply false
+    // ✅ Tambahkan plugin Kotlin Android (opsional tapi penting jika project menggunakan Kotlin)
+    id 'org.jetbrains.kotlin.android' version '2.0.20' apply false
+}
+
+// ✅ Repositori global untuk semua subproject
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+// ✅ Direktori build utama Flutter
+rootProject.buildDir = "../build"
+
+// ✅ Set agar setiap subproject memiliki direktori build sendiri
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+
+// ✅ Pastikan project app selalu dievaluasi setelah root project
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+// ✅ Task untuk membersihkan project secara menyeluruh
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

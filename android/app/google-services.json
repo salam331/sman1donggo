@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "209808188679",
+    "project_id": "sman1donggo-4147f",
+    "storage_bucket": "sman1donggo-4147f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:209808188679:android:059cab3b9eb398ceb511a2",
+        "android_client_info": {
+          "package_name": "umm.sman1donggo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeg0LeaNIgb59vuBvL6iAU-JFJNVmE7YI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
